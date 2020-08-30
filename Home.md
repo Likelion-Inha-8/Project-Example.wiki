@@ -11,13 +11,19 @@
 
 <br>
 
-## 3. 개발 일지
+## 3. 컨벤션
+
+- [Git 컨벤션](https://github.com/Likelion-Inha-8/sebeomjjang/wiki/Git-Convention)
+
+<bㄱ>
+
+## 4. 개발 일지
 
 - [1주차 개발일지]()
 
 <br>
 
-## 4. 유용한 링크
+## 5. 유용한 링크
 
 - [django]()
 
