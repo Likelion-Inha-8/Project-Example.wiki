@@ -15,7 +15,7 @@
 
 - [Git 컨벤션](https://github.com/Likelion-Inha-8/sebeomjjang/wiki/Git-Convention)
 
-<bㄱ>
+<br>
 
 ## 4. 개발 일지
 
